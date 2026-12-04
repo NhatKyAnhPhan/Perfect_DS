@@ -1,0 +1,50 @@
+<svg width="310" height="62" viewBox="0 0 310 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="310" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4" />
+      <stop offset="100%" stop-color="#00B4FF" />
+    </linearGradient>
+    
+    
+    <linearGradient id="gloss" x1="155" y1="0" x2="155" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+    </linearGradient>
+
+    
+    <filter id="shadow" x="0" y="0" width="310" height="62" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0078D4" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  
+  <rect x="6" y="4" width="298" height="48" rx="12" fill="url(#btnGrad)" filter="url(#shadow)" />
+  
+  <rect x="6" y="4" width="298" height="24" rx="12" fill="url(#gloss)" />
+  
+  <rect x="6.5" y="4.5" width="297" height="47" rx="11.5" stroke="#FFFFFF" stroke-opacity="0.35" />
+
+  
+  <g transform="translate(26, 17)" fill="#FFFFFF">
+    <rect x="0" y="0" width="10" height="10" rx="1.5" />
+    <rect x="12" y="0" width="10" height="10" rx="1.5" />
+    <rect x="0" y="12" width="10" height="10" rx="1.5" />
+    <rect x="12" y="12" width="10" height="10" rx="1.5" />
+  </g>
+
+  
+  <text x="62" y="26" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.5">
+    TẢI PERFECTDS v1.0.0
+  </text>
+  <text x="62" y="42" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">
+    Windows 10 / 11 · 64-bit (.exe)
+  </text>
+
+  
+  <g transform="translate(268, 19)" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 1v12" />
+    <path d="M4 9l5 5 5-5" />
+    <path d="M2 17h14" />
+  </g>
+</svg>
