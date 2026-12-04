@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/NhatKyAnhPhan/Perfect_DS/releases/download/v1.0.0/perfectds.exe">
-    <img src="https://img.shields.io/badge/T%E1%BA%A2I%20PERFECTDS-WINDOWS%2010%2F11%20%C2%B7%2064--BIT-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Tải PerfectDS cho Windows 10/11 64-bit">
+    <img src="https://custom-icon-badges.demolab.com/badge/T%E1%BA%A3i_PerfectDS-Windows_10%2F11_(64--bit)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Tải PerfectDS" height="42">
   </a>
 </p>
 
